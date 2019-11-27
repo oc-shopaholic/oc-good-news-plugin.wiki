@@ -97,7 +97,7 @@ _Get an article collection, apply sorting + filter by published status + [`Pagin
 
     {# Render the article list #}
     <div class="article-list-wrapper">
-        {% for obArticle in obArticleList %}
+        {% for obArticle in arArticleList %}
             <div data-id="{{ obArticle.id }}">
                 <h2>{{ obArticle.title }}</h2>
                 <span>{{ obArticle.published_start.format('F d, Y') }}</span>
