@@ -22,7 +22,7 @@ slug_required = 1
     {% if obArticle.preview_image is not empty %}
         <img src="{{ obArticle.preview_image.path }}" title="{{ obArticle.preview_image.title }}" alt="{{ obArticle.preview_image.description }}">
     {% endif %}
-    <div>{{ obArticle.description|raw }}</div>
+    <div>{{ obArticle.content|raw }}</div>
 </div>
 ```
 
@@ -44,7 +44,7 @@ Usage example:
         {% if obArticle.preview_image is not empty %}
             <img src="{{ obArticle.preview_image.path }}" title="{{ obArticle.preview_image.title }}" alt="{{ obArticle.preview_image.description }}">
         {% endif %}
-        <div>{{ obArticle.description|raw }}</div>
+        <div>{{ obArticle.content|raw }}</div>
     </div>
 {% endif %}
 ```
